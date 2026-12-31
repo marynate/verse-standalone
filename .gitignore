@@ -1,0 +1,7 @@
+# Generated release archives and executables belong in GitHub Release assets, not Git history.
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+/.dev/
