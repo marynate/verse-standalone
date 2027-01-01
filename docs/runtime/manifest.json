@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "snapshot": "Dec 24 2026",
+  "profile": "Shipping",
+  "script": "0.1.0-95f129672a4f/verse-Wasm-Shipping.js",
+  "wasm": "0.1.0-95f129672a4f/verse-Wasm-Shipping.wasm",
+  "wasmBytes": 18409502,
+  "sha256": {
+    "verse-Wasm-Shipping.js": "c925cfc867153d3734540c5737b331a8319527eb706aa16535119344790f1add",
+    "verse-Wasm-Shipping.wasm": "95f129672a4f65b5c2f3d69c457324740047c8e3106c8da5f2682b1363875db5"
+  }
+}

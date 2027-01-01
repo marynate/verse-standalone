@@ -1,0 +1,8 @@
+.brand{display:inline-flex;align-items:center;gap:9px;flex:none;font:27px/1.2 Inter,"Segoe UI",Arial,sans-serif;letter-spacing:-1.1px;white-space:nowrap;text-decoration:none;color:inherit}
+.brand img,.brand picture{display:block;flex:none;width:29px;height:29px}
+.wordmark{display:inline-block}
+.wordmark strong{font-weight:750}
+.wordmark>span{font-weight:450}
+@media(max-width:900px){.brand{font-size:23px;gap:7px}.brand img,.brand picture{width:27px;height:27px}}
+@media(max-width:540px){.brand{font-size:20px;gap:6px}.brand img,.brand picture{width:24px;height:24px}}
+@media(max-width:360px){.brand{font-size:18px;letter-spacing:-.8px}}
