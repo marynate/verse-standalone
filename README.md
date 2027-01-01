@@ -1,7 +1,7 @@
 <h1><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/verse-standalone-mark-light.svg">
-  <img src="assets/verse-standalone-mark.svg" alt="" width="40" height="40" align="absmiddle">
-</picture> VerseStandalone</h1>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/verse-standalone-lockup-dark.svg">
+  <img src="assets/verse-standalone-lockup-light.svg" alt="VerseStandalone" height="48">
+</picture></h1>
 
 An independently maintained distribution of Epic's Verse compiler and runtime, built from an Unreal Engine fork. Run and learn Verse without Unreal Editor or UEFN.
 
