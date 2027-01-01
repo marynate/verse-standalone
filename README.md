@@ -7,7 +7,7 @@ An independently maintained distribution of Epic's Verse compiler and runtime, b
 
 **Free · Windows x64 · CLI and interactive REPL**
 
-[Website](https://marynate.github.io/verse-standalone/) · [VersePlayground](https://marynate.github.io/verse-standalone/playground/)
+[VersePlayground](https://marynate.github.io/verse-standalone/playground/) · [VerseBench](https://marynate.github.io/versebench/)
 
 ## Get started
 
@@ -30,8 +30,6 @@ Type `.help` for commands or `.quit` to exit.
 Replace the example path with your own `.verse` file to run your program.
 
 ## Benchmarks
-
-Benchmark results: [VerseBench repository](https://github.com/marynate/versebench) · [Benchmark website](https://marynate.github.io/versebench/).
 
 [![VerseBench comparison of eight workloads across ten runtimes, January 1, 2027](assets/benchmark-results.svg)](https://github.com/marynate/versebench/blob/47a91a127b3f1a597b87e48a9417627fc1f285bc/docs/results.json)
 
