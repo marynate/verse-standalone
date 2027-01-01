@@ -33,7 +33,7 @@ Replace the example path with your own `.verse` file to run your program.
 
 Upstream: [UnrealEngine/UnrealEngine](https://github.com/UnrealEngine/UnrealEngine/commit/034a17b91cbb5d53621d06c5b67f77bedce30535), `034a17b91cbb5d53621d06c5b67f77bedce30535` (Dec 24, 2026).
 
-From a clean Unreal Engine checkout after normal dependency setup, place the source patch next to the checkout and run:
+Download the [source patch ZIP](https://github.com/marynate/verse-standalone/releases/download/0.1.0/VerseStandalone-0.1.0-source.zip), extract the patch next to a clean Unreal Engine checkout after dependency setup, and run:
 
 ```powershell
 git switch --detach 034a17b91cbb5d53621d06c5b67f77bedce30535
